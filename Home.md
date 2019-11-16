@@ -1,1 +1,1 @@
-Welcome to the GGM-Units wiki!
+This project is just me putting together some units that I intend to use in missions in the future. When I have time I'll update this wiki with addon requirements, seeing as how I use quite a few of them for my units.
